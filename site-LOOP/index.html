@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Folheia - Início</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- MENU DE NAVEGAÇÃO -->
+  <header class="menu">
+    <span class="logo">Folheia</span>
+    <a href="feed.html" class="ativo">Início</a>
+    <a href="#">Estante</a>
+    <a href="#">Clubes</a>
+    <a href="#">Perfil</a>
+    <a href="login.html">Sair</a>
+  </header>
+
+  <div class="container">
+
+    <!-- INFORMAÇÕES DO USUÁRIO -->
+    <aside class="card perfil">
+      <div class="avatar grande">MA</div>
+      <h2>Marina Alves</h2>
+      <p>@marina.le</p>
+      <p>42 livros lidos em 2026</p>
+      <hr>
+      <strong>Lendo agora</strong>
+      <p>Dom Casmurro, 62%</p>
+      <div class="barra"><div class="progresso"></div></div>
+    </aside>
+
+    <main>
+
+      <!-- CRIAR PUBLICAÇÃO -->
+      <section class="card nova">
+        <div class="avatar">MA</div>
+        <div class="nova-campo">
+          <textarea placeholder="O que você está lendo hoje?"></textarea>
+          <button class="botao">Publicar</button>
+        </div>
+      </section>
+
+      <!-- PUBLICAÇÃO 1 -->
+      <article class="card">
+        <div class="autor">
+          <div class="avatar">RS</div>
+          <div>
+            <strong>Rafael Souza</strong><br>
+            <small>terminou um livro, há 2 horas</small>
+          </div>
+        </div>
+        <p>Vidas Secas me deixou sem palavras. O final é forte demais.</p>
+        <p class="estrelas">★★★★★</p>
+        <div class="acoes">
+          <button class="curtir curtido">🔖 Curtido</button>
+          <button>✎ Comentar</button>
+          <button>↗ Partilhar</button>
+        </div>
+        <p class="comentario"><strong>Ana:</strong> Um dos meus favoritos também!</p>
+      </article>
+
+      <!-- PUBLICAÇÃO 2 -->
+      <article class="card">
+        <div class="autor">
+          <div class="avatar">CM</div>
+          <div>
+            <strong>Clube Machado</strong><br>
+            <small>citação do dia, há 5 horas</small>
+          </div>
+        </div>
+        <blockquote>Marcada na página 120: "Nada é mais cruel do que a saudade de um tempo que não volta."</blockquote>
+        <div class="acoes">
+          <button class="curtir">🔖 Curtir</button>
+          <button>✎ Comentar</button>
+          <button>↗ Partilhar</button>
+        </div>
+      </article>
+
+      <!-- PUBLICAÇÃO 3 -->
+      <article class="card">
+        <div class="autor">
+          <div class="avatar">LP</div>
+          <div>
+            <strong>Lucas Prado</strong><br>
+            <small>quer ler, ontem</small>
+          </div>
+        </div>
+        <p>Alguém indica um livro parecido com O Hobbit? Quero começar a próxima aventura.</p>
+        <div class="acoes">
+          <button class="curtir">🔖 Curtir</button>
+          <button>✎ 3 comentários</button>
+          <button>↗ Partilhar</button>
+        </div>
+        <p class="comentario"><strong>Bia:</strong> Experimenta O Nome do Vento.</p>
+      </article>
+
+    </main>
+  </div>
+
+</body>
+</html>

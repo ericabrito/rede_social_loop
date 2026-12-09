@@ -1,0 +1,228 @@
+:root {
+  --papel: #FAF6EE;
+  --tinta: #2B2A33;
+  --verde: #2F5D50;
+  --terracota: #C4552D;
+  --mostarda: #E8B04B;
+  --azul: #5B7C99;
+  --borda: #E4DDD0;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--papel);
+  color: var(--tinta);
+}
+
+/* MENU */
+.menu {
+  background: var(--verde);
+  padding: 0 60px;
+  display: flex;
+  align-items: center;
+}
+
+.menu .logo {
+  color: white;
+  font-family: Georgia, serif;
+  font-size: 22px;
+  font-weight: bold;
+  margin-right: 20px;
+}
+
+.menu a {
+  color: #cfe0d9;
+  text-decoration: none;
+  padding: 18px 14px;
+  border-bottom: 3px solid transparent;
+}
+
+.menu a:hover {
+  color: white;
+}
+
+/* página atual: sublinhado mostarda */
+.menu a.ativo {
+  color: white;
+  font-weight: bold;
+  border-bottom: 3px solid var(--mostarda);
+}
+
+/* LAYOUT: perfil à esquerda, feed à direita */
+.container {
+  max-width: 970px;
+  margin: 24px auto;
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+main {
+  flex: 1;
+}
+
+/* CARDS */
+.card {
+  background: white;
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+/* PERFIL */
+.perfil {
+  width: 230px;
+  text-align: center;
+  margin-bottom: 0;
+}
+
+.perfil h2 {
+  font-family: Georgia, serif;
+  font-size: 18px;
+  margin: 8px 0 0;
+}
+
+.perfil p {
+  font-size: 14px;
+  margin: 4px 0;
+}
+
+.perfil hr {
+  border: none;
+  border-top: 1px solid var(--borda);
+  margin: 14px 0;
+}
+
+.barra {
+  background: var(--borda);
+  height: 8px;
+  border-radius: 4px;
+}
+
+.progresso {
+  background: var(--verde);
+  width: 62%;
+  height: 8px;
+  border-radius: 4px;
+}
+
+/* AVATAR (bolinha com iniciais) */
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--azul);
+  color: white;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.avatar.grande {
+  width: 72px;
+  height: 72px;
+  font-size: 24px;
+  margin: 0 auto;
+}
+
+/* CRIAR PUBLICAÇÃO */
+.nova {
+  display: flex;
+  gap: 12px;
+}
+
+.nova-campo {
+  flex: 1;
+  text-align: right;
+}
+
+textarea {
+  width: 100%;
+  height: 60px;
+  box-sizing: border-box;
+  padding: 10px;
+  font-size: 15px;
+  background: var(--papel);
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+}
+
+.botao {
+  background: var(--terracota);
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 20px;
+  margin-top: 8px;
+  cursor: pointer;
+}
+
+.botao:hover {
+  background: #a8441f;
+}
+
+/* PUBLICAÇÕES */
+.autor {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.autor small {
+  color: #666;
+}
+
+.estrelas {
+  color: var(--mostarda);
+  font-size: 20px;
+  margin: 0;
+}
+
+blockquote {
+  margin: 14px 0;
+  padding-left: 14px;
+  border-left: 4px solid var(--verde);
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 18px;
+}
+
+/* BOTÕES CURTIR / COMENTAR / PARTILHAR */
+.acoes {
+  border-top: 1px solid var(--borda);
+  margin-top: 12px;
+  padding-top: 10px;
+}
+
+.acoes button {
+  background: none;
+  border: none;
+  color: var(--azul);
+  font-size: 14px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.acoes button:hover {
+  background: var(--papel);
+}
+
+/* curtido: fica mostarda */
+.acoes .curtido {
+  background: var(--mostarda);
+  color: var(--tinta);
+  font-weight: bold;
+}
+
+.comentario {
+  background: var(--papel);
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+}
