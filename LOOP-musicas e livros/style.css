@@ -1,0 +1,160 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* INTRODUÇÃO DO LOOP */
+
+.intro {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.intro video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* TELA DE LOGIN */
+
+.banner {
+    display: none;
+    background-image: url(img/fundo.png);
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+}
+
+.telalogin {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login {
+    width: 360px;
+    max-width: 90%;
+    padding: 32px 24px;
+    box-sizing: border-box;
+    background-color: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 24px;
+}
+
+.login .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    background: none;
+    padding: 0;
+    margin: 0;
+    box-shadow: none;
+}
+
+.login .logo {
+    height: 56px;
+    width: auto;
+    margin: 0 0 8px;
+}
+
+.login .bemvindo {
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    margin: 0;
+    text-align: center;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.login .subtitulologin {
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 14px;
+    text-align: center;
+    margin: 0 0 6px;
+}
+
+/* CAMPOS */
+
+.login input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid transparent;
+    border-radius: 14px;
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.3s, background-color 0.3s;
+}
+
+.login input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.login input:focus {
+    border-color: rgb(190, 255, 60);
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+/* BOTÃO ENTRAR */
+
+.login .entrar {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 14px;
+    background-color: rgb(190, 255, 60);
+    color: black;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.login .entrar:hover {
+    background-color: rgb(210, 255, 110);
+    color: black;
+    box-shadow: 0 0 20px rgba(190, 255, 60, 0.4);
+}
+
+.login .esqueci {
+    color: rgb(190, 255, 60);
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.login .esqueci:hover {
+    text-decoration: underline;
+}
+
+.login .criarconta {
+    margin: 4px 0 0;
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 13px;
+}
+
+.login .criarconta a {
+    color: rgb(190, 255, 60);
+    text-decoration: none;
+}
+
+.login .criarconta a:hover {
+    text-decoration: underline;
+}
